@@ -1,0 +1,60 @@
+/* ===============================
+   COLORS
+================================ */
+
+:root {
+
+    --primary: #0d6efd;
+    --primary-hover: #0b5ed7;
+
+    --secondary: #6c757d;
+
+    --success: #198754;
+    --danger: #dc3545;
+    --warning: #ffc107;
+    --info: #0dcaf0;
+
+    --white: #ffffff;
+    --black: #000000;
+
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+
+    --bg-color: #f5f5f5;
+    --card-bg: #ffffff;
+
+    --border-color: #dddddd;
+
+    --table-header: #f3f4f6;
+
+    --sidebar-bg: #ffffff;
+    --navbar-bg: #ffffff;
+    --footer-bg: #212529;
+
+    --footer-text: #ffffff;
+
+    --hover-bg: #f1f5f9;
+
+    --shadow: 0 2px 8px rgba(0,0,0,.08);
+
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+
+    --transition: all .3s ease;
+
+    --container-width: 1200px;
+
+    --space-xs: 5px;
+    --space-sm: 10px;
+    --space-md: 15px;
+    --space-lg: 20px;
+    --space-xl: 30px;
+
+    --font-xs: 12px;
+    --font-sm: 14px;
+    --font-md: 16px;
+    --font-lg: 20px;
+    --font-xl: 28px;
+
+}

@@ -1,0 +1,171 @@
+/* ===============================
+   NAVBAR
+================================ */
+
+.navbar{
+    background: var(--navbar-bg);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:70px;
+    gap:20px;
+}
+
+/* ===============================
+   LOGO
+================================ */
+
+.logo a{
+    font-size:26px;
+    font-weight:700;
+    color:var(--primary);
+    text-decoration:none;
+}
+
+/* ===============================
+   NAVIGATION
+================================ */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-links a{
+    color:var(--text-primary);
+    text-decoration:none;
+    font-weight:500;
+    transition:var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:var(--primary);
+}
+
+/* ===============================
+   SEARCH
+================================ */
+
+.search-box{
+    flex:1;
+    max-width:350px;
+}
+
+.search-box input{
+    width:100%;
+    padding:10px 15px;
+    border:1px solid var(--border-color);
+    border-radius:var(--radius-sm);
+    outline:none;
+}
+
+.search-box input:focus{
+    border-color:var(--primary);
+}
+
+/* ===============================
+   RIGHT SECTION
+================================ */
+
+.nav-icons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.nav-icon{
+    position:relative;
+    font-size:22px;
+    text-decoration:none;
+    color:var(--text-primary);
+}
+
+.nav-icon:hover{
+    color:var(--primary);
+}
+
+.badge-count{
+    position:absolute;
+    top:-8px;
+    right:-10px;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:var(--danger);
+    color:#fff;
+    font-size:11px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.nav-icons .btn{
+    padding:8px 16px;
+}
+
+/* ===============================
+   MOBILE MENU
+================================ */
+
+.menu-btn{
+    display:none;
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width:992px){
+
+    .search-box{
+        max-width:220px;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .navbar .container{
+        flex-wrap:wrap;
+        height:auto;
+        padding:15px 0;
+    }
+
+    .search-box{
+        order:3;
+        width:100%;
+        max-width:100%;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-icons{
+        gap:12px;
+    }
+
+    .nav-icons .btn{
+        display:none;
+    }
+
+}
